@@ -1,0 +1,13 @@
+{
+  "name": "Dark Default",
+  "colors": {
+    "background": "#1e1e1e",
+    "text": "#d4d4d4",
+    "cursor": "#ffffff",
+    "selection": "#264f78",
+    "line_number": "#858585",
+    "keyword": "#569cd6",
+    "comment": "#6a9955",
+    "string": "#ce9178"
+  }
+}

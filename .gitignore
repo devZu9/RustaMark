@@ -1,0 +1,16 @@
+# Rust build
+/target
+src-tauri/target/
+
+# Generated
+dist/
+
+# Local user data
+data/
+
+# IDE
+.vs/
+.vscode/
+*.swp
+*.swo
+*~

@@ -1,0 +1,13 @@
+{
+  "name": "Light Default",
+  "colors": {
+    "background": "#ffffff",
+    "text": "#1e1e1e",
+    "cursor": "#000000",
+    "selection": "#add6ff",
+    "line_number": "#6c6c6c",
+    "keyword": "#0000ff",
+    "comment": "#008000",
+    "string": "#a31515"
+  }
+}

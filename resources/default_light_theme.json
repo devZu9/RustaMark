@@ -1,0 +1,27 @@
+{
+  "name": "Light Default",
+  "version": 1,
+  "extends": null,
+  "colors": {
+    "bg-primary": "#f5f5f5",
+    "bg-secondary": "#e8e8e8",
+    "bg-editor": "#ffffff",
+    "bg-surface": "#ffffff",
+    "bg-hover": "#e0e0e0",
+    "text-primary": "#1a1a1a",
+    "text-secondary": "#666",
+    "text-bright": "#000000",
+    "text-muted": "#aaa",
+    "border": "#ccc",
+    "border-focus": "#888",
+    "border-menu": "rgba(0,0,0,0.08)",
+    "shadow-menu": "0 12px 40px rgba(0,0,0,0.15)"
+  },
+  "icons": {
+    "menu": "text-indent"
+  },
+  "fonts": {
+    "ui": "'Segoe UI', 'Arial', sans-serif",
+    "editor": "'Cascadia Code', 'Fira Code', 'Consolas', monospace"
+  }
+}

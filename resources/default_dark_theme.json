@@ -1,0 +1,27 @@
+{
+  "name": "Dark Default",
+  "version": 1,
+  "extends": null,
+  "colors": {
+    "bg-primary": "#0d0d0d",
+    "bg-secondary": "#161616",
+    "bg-editor": "#1a1a1a",
+    "bg-surface": "#1c1c1e",
+    "bg-hover": "#2e2e32",
+    "text-primary": "#d4d4d4",
+    "text-secondary": "#999",
+    "text-bright": "#ffffff",
+    "text-muted": "#666",
+    "border": "#252525",
+    "border-focus": "#404040",
+    "border-menu": "rgba(255,255,255,0.06)",
+    "shadow-menu": "0 12px 40px rgba(0,0,0,0.7)"
+  },
+  "icons": {
+    "menu": "text-indent"
+  },
+  "fonts": {
+    "ui": "'Segoe UI', 'Arial', sans-serif",
+    "editor": "'Cascadia Code', 'Fira Code', 'Consolas', monospace"
+  }
+}

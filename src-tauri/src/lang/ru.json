@@ -1,0 +1,25 @@
+{
+  "locale": "ru",
+  "translations": {
+    "app_title": "RustaMark",
+    "menu_file": "Файл",
+    "menu_editor": "Редактор",
+    "menu_new_panel": "Новая панель",
+    "menu_new_window": "Новое окно",
+    "menu_open_file": "Открыть файл",
+    "menu_open_recent": "Открыть последний",
+    "menu_save": "Сохранить",
+    "menu_save_as": "Сохранить как",
+    "menu_auto_save": "Авто-сохранение",
+    "menu_undo": "Отменить",
+    "menu_redo": "Возвратить",
+    "menu_copy": "Копировать",
+    "menu_cut": "Вырезать",
+    "menu_paste": "Вставить",
+    "status_words": "Слов: {count}",
+    "status_chars": "Символов: {count}",
+    "status_lines": "Строк: {count}",
+    "status_saved": "Сохранено",
+    "status_unsaved": "Не сохранено"
+  }
+}

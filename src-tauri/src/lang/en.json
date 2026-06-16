@@ -1,0 +1,25 @@
+{
+  "locale": "en",
+  "translations": {
+    "app_title": "RustaMark",
+    "menu_file": "File",
+    "menu_editor": "Editor",
+    "menu_new_panel": "New Panel",
+    "menu_new_window": "New Window",
+    "menu_open_file": "Open File",
+    "menu_open_recent": "Open Recent",
+    "menu_save": "Save",
+    "menu_save_as": "Save As",
+    "menu_auto_save": "Auto Save",
+    "menu_undo": "Undo",
+    "menu_redo": "Redo",
+    "menu_copy": "Copy",
+    "menu_cut": "Cut",
+    "menu_paste": "Paste",
+    "status_words": "Words: {count}",
+    "status_chars": "Chars: {count}",
+    "status_lines": "Lines: {count}",
+    "status_saved": "Saved",
+    "status_unsaved": "Unsaved"
+  }
+}
