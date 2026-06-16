@@ -8,6 +8,9 @@ dist/
 # Local user data
 data/
 
+# ТЗ
+ТЗ RustaMark.md
+
 # IDE
 .vs/
 .vscode/
