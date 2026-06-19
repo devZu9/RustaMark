@@ -41,26 +41,21 @@ async function applyTheme(themeName) {
 const menuData = [{
     label: 'Файл',
     children: [
-        { label: 'Создать', children: [
-            { label: 'Маркдаун' },
-            { label: 'Простой текст' },
-        ]},
-        { label: 'Новое окно' },
-        { label: 'Открыть', children: [
-            { label: 'Недавние' },
-            { label: 'Из папки' },
-        ]},
-        { label: 'Сохранить' },
-        { label: 'Сохранить как' },
+        { label: 'Новая вкладка', action: 'new' },
+        { label: 'Новое окно', action: 'new_window' },
+        { label: 'Открыть', action: 'open' },
+        { label: 'Сохранить', action: 'save' },
+        { label: 'Сохранить как', action: 'save_as' },
+        { label: 'Закрыть вкладку', action: 'close' },
     ]
 }, {
     label: 'Редактор',
     children: [
-        { label: 'Отменить' },
-        { label: 'Возвратить' },
-        { label: 'Копировать' },
-        { label: 'Вырезать' },
-        { label: 'Вставить' },
+        { label: 'Отменить', action: 'undo' },
+        { label: 'Возвратить', action: 'redo' },
+        { label: 'Копировать', action: 'copy' },
+        { label: 'Вырезать', action: 'cut' },
+        { label: 'Вставить', action: 'paste' },
     ]
 }];
 
@@ -89,6 +84,7 @@ function renderMenu(items, level) {
         }
         div.addEventListener('click', e => {
             e.stopPropagation();
+            if (item.action) invokeAction(item.action);
             if (!hasChildren) closeMenu();
             div.style.background = '#3f3f46';
             setTimeout(() => div.style.background = '', 180);
@@ -209,25 +205,25 @@ menuSystem.addEventListener('mouseleave', e => {
 }, true);
 
 document.addEventListener('keydown', e => {
-    if (e.key === 'Escape' && isMenuOpen) closeMenu();
+    if (isMenuOpen) {
+        if (e.code === 'Escape') closeMenu();
+        return;
+    }
+    const ctrl = e.ctrlKey || e.metaKey;
+    if (!ctrl) return;
+    switch (e.code) {
+        case 'KeyN': e.preventDefault(); invokeAction('new'); break;
+        case 'KeyO': e.preventDefault(); invokeAction('open'); break;
+        case 'KeyS':
+            e.preventDefault();
+            invokeAction(e.shiftKey ? 'save_as' : 'save');
+            break;
+        case 'KeyW': e.preventDefault(); invokeAction('close'); break;
+        case 'Tab': e.preventDefault(); switchToNextTab(); break;
+    }
 });
-
-// ─── Редактор ───
-const editor = document.getElementById('editor');
-const statusText = document.getElementById('status-text');
-
-function updateStats() {
-    const text = editor.value;
-    const words = text.split(/\s+/).filter(w => w).length;
-    const chars = text.length;
-    const lines = (text.match(/\n/g) || []).length + 1;
-    statusText.textContent = `Слов: ${words} | Символов: ${chars} | Строк: ${lines}`;
-}
-
-editor.addEventListener('input', updateStats);
 
 // ─── Инициализация ───
 applyTheme(DEFAULT_THEME);
 buildMainMenu();
-updateStats();
-setInterval(updateStats, 250);
+initTabs();
